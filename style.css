@@ -1,0 +1,136 @@
+body {
+    background-color: #f7f3ee;
+    color: #3b2f2f;
+    font-family: Tahoma, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.header-box {
+    background-color: #8c583a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.header-box h1 {
+    font-family: Georgia, serif;
+    margin: 0 0 8px 0;
+}
+
+.nav-box {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.nav-box a {
+    display: inline-block;
+    background-color: #d9822b;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.nav-box a:hover {
+    background-color: #8c583a;
+}
+
+.content-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.content-box h1 {
+    color: #8c583a;
+    font-family: Georgia, serif;
+}
+
+.product-card {
+    background-color: #fdfaf7;
+    border: 1px solid #e2d5c8;
+    width: 280px;
+    margin: 0 auto;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.product-card img {
+    width: 220px;
+    height: 150px;
+    border-radius: 6px;
+}
+
+.price {
+    color: #8c583a;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.product-card a {
+    display: inline-block;
+    background-color: #d9822b;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 7px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.product-card a:hover {
+    background-color: #8c583a;
+}
+
+.form-box {
+    background-color: #ffffff;
+    width: 340px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"] {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #8c583a;
+    border-radius: 5px;
+    background-color: #fdfaf7;
+}
+
+.form-box input[type="submit"] {
+    background-color: #d9822b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-box input[type="submit"]:hover {
+    background-color: #8c583a;
+}
+
+.footer-box {
+    background-color: #3b2f2f;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
